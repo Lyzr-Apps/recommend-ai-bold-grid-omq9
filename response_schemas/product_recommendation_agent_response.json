@@ -1,0 +1,30 @@
+{
+  "agent_name": "Product Recommendation Agent",
+  "agent_id": "6994c1dbf494b62499364b4d",
+  "description": "Engages existing customers in conversation to understand their current product usage, needs, and preferences, then searches the product catalog knowledge base to recommend complementary products, upgrades, and alternatives with detailed explanations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "recommendations": [
+      {
+        "product_name": "string",
+        "description": "string",
+        "fit_reason": "string"
+      }
+    ],
+    "has_recommendations": "boolean"
+  },
+  "example_response": {
+    "response": "The agent's conversational response to the customer including product recommendations and explanations",
+    "recommendations": [
+      {
+        "product_name": "Name of the recommended product",
+        "description": "Brief description of the product",
+        "fit_reason": "Why this product is a good fit for the customer"
+      }
+    ],
+    "has_recommendations": false
+  }
+}

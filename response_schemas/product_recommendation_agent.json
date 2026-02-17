@@ -1,0 +1,14 @@
+{
+  "agent_name": "Product Recommendation Agent",
+  "agent_id": "6994c1dbf494b62499364b4d",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "6994c1c67049059138dd23f5",
+  "schema": {
+    "response": "string - The agent's conversational response to the customer including product recommendations and explanations",
+    "recommendations": "array of {product_name, description, fit_reason}",
+    "has_recommendations": "boolean"
+  }
+}
